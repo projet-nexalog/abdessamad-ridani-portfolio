@@ -4,168 +4,653 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f51606">
-  <meta name="description" content="Abdessamad Ridani, élève-ingénieur en génie industriel à Casablanca. Projets de planification, de simulation mécanique et d’IoT industriel.">
+  <meta name="description" content="Abdessamad Ridani, élève-ingénieur en génie industriel à Casablanca. Entrepreneuriat, supply chain, optimisation, mécanique et réalisations d’atelier.">
   <title>Abdessamad Ridani — Génie industriel</title>
-  <link rel="icon" href="assets/ar.svg">
-  <link rel="preload" href="assets/rencontre.png" as="image">
+  <link rel="icon" href="assets/ar.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/mains-sm.webp" as="image" media="(max-width: 800px)">
+  <link rel="preload" href="assets/mains.webp" as="image" media="(min-width: 801px)">
   <link rel="stylesheet" href="style.css">
   <script src="main.js" defer></script>
 </head>
 <body>
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15"/></symbol>
-    <symbol id="down" viewBox="0 0 24 24"><path d="M12 2v20M3 13l9 9 9-9"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18M4 13l8 8 8-8"/></symbol>
     <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20M4 6.5c4 2 12 2 16 0M4 17.5c4-2 12-2 16 0"/></symbol>
   </svg>
+
   <a class="skip" href="#projets">Aller aux projets</a>
+
+  <div class="float-bar" aria-hidden="true">
+    <a class="float-logo" href="#accueil" tabindex="-1" aria-label="Retour en haut">A<i>R</i></a>
+    <nav class="float-nav" aria-label="Navigation rapide">
+      <a href="#projets" tabindex="-1">Projets</a>
+      <a href="#profil" tabindex="-1">À propos</a>
+      <a href="#parcours" tabindex="-1">Parcours</a>
+      <a href="#atelier" tabindex="-1">Atelier</a>
+    </nav>
+    <div class="float-actions">
+      <a class="float-cv" href="assets/CV-Abdessamad-Ridani.pdf" target="_blank" rel="noopener noreferrer" tabindex="-1">CV <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a class="float-contact" href="#contact" tabindex="-1">Contact</a>
+    </div>
+  </div>
+
   <main>
-    <section class="hero" id="accueil" aria-labelledby="name">
-      <header>
-        <a class="logo" href="#accueil" aria-label="Abdessamad Ridani, accueil">A<i>R</i></a>
-        <nav id="nav" aria-label="Navigation principale">
-          <a href="#projets">Projets</a>
-          <a href="#profil">À propos</a>
-          <a href="#parcours">Parcours</a>
-        </nav>
-        <a class="pill" href="#contact">Contact <span><svg><use href="#arrow"/></svg></span></a>
-        <button id="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span></button>
-      </header>
-      <p class="intro">Élève-ingénieur en génie industriel<br>à l’Université Mundiapolis.<br>De l’usinage à l’industrie 4.0.</p>
-      <div class="scene" aria-hidden="true">
-        <div class="hands"><div class="stone"></div><div class="steel"></div></div>
-        <div class="target"><b></b><b></b><b></b><b></b></div>
-      </div>
-      <h1 id="name"><span>Abdessamad</span> <em>Ridani</em></h1>
-      <div class="hero-base">
-        <div class="location"><svg aria-hidden="true"><use href="#globe"/></svg>Casablanca, Maroc <time id="clock"></time></div>
-        <a href="#projets">Explorer les projets <svg aria-hidden="true"><use href="#down"/></svg></a>
-      </div>
-    </section>
+    <div class="opening" id="accueil">
+      <section class="hero" aria-labelledby="name">
+        <header>
+          <a class="logo" href="#accueil" aria-label="Abdessamad Ridani, accueil">A<i>R</i></a>
+          <nav id="nav" aria-label="Navigation principale">
+            <a href="#projets">Projets</a>
+            <a href="#profil">À propos</a>
+            <a href="#parcours">Parcours</a>
+            <a href="#atelier">Atelier</a>
+          </nav>
+          <a class="pill" href="#contact">Contact <span><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+          <button id="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span></button>
+        </header>
+
+        <p class="intro">Élève-ingénieur en génie industriel<br>à l’Université Mundiapolis.<br>De l’usinage à l’industrie 4.0.</p>
+
+        <div class="scene">
+          <div class="hands" aria-hidden="true">
+            <div class="stone"></div>
+            <div class="steel"></div>
+          </div>
+          <a class="target" href="#projets" aria-label="Explorer les projets">
+            <b></b><b></b><b></b><b></b>
+            <svg aria-hidden="true" viewBox="0 0 100 100">
+              <circle class="ticks" cx="50" cy="50" r="46" pathLength="120"/>
+              <circle class="orbit" cx="50" cy="50" r="37" pathLength="100"/>
+              <path class="spark" d="M50 32Q51 49 62 50Q51 51 50 68Q49 51 38 50Q49 49 50 32Z"/>
+            </svg>
+          </a>
+        </div>
+
+        <h1 id="name"><span>Abdessamad</span> <em>Ridani</em></h1>
+
+        <div class="hero-base">
+          <div class="location"><svg aria-hidden="true"><use href="#globe"/></svg>Casablanca, Maroc <time id="clock"></time></div>
+          <a class="scroll-cue" href="#projets">Explorer les projets <svg aria-hidden="true"><use href="#down"/></svg></a>
+        </div>
+      </section>
+    </div>
 
     <section id="projets" class="section">
       <div class="heading reveal">
         <h2>Projets <em>choisis</em></h2>
-        <span class="label">01 — 04</span>
+        <span class="label" id="count" aria-live="polite">01 — 11</span>
       </div>
-      <div class="grid">
-        <button class="project reveal" data-id="atlas" aria-haspopup="dialog">
-          <span class="cover"></span>
-          <span class="meta">01 &nbsp; / &nbsp; Planification de production</span>
-          <span class="project-name">Atlas Optics Maroc <svg aria-hidden="true"><use href="#arrow"/></svg></span>
-        </button>
-        <button class="project reveal" data-id="four" aria-haspopup="dialog">
-          <span class="cover"></span>
-          <span class="meta">02 &nbsp; / &nbsp; IoT industriel</span>
-          <span class="project-name">Jumeau numérique d’un four <svg aria-hidden="true"><use href="#arrow"/></svg></span>
-        </button>
-        <button class="project reveal" data-id="euro" aria-haspopup="dialog">
-          <span class="cover"></span>
-          <span class="meta">03 &nbsp; / &nbsp; Simulation des flux</span>
-          <span class="project-name">Euro Ceramica <svg aria-hidden="true"><use href="#arrow"/></svg></span>
-        </button>
-        <button class="project reveal" data-id="poulie" aria-haspopup="dialog">
-          <span class="cover"></span>
-          <span class="meta">04 &nbsp; / &nbsp; Calcul mécanique</span>
-          <span class="project-name">Analyse d’une poulie <svg aria-hidden="true"><use href="#arrow"/></svg></span>
-        </button>
+
+      <div class="filters reveal" role="group" aria-label="Filtrer les projets par domaine">
+        <button type="button" data-filter="tous" aria-pressed="true">Tous</button>
+        <button type="button" data-filter="création" aria-pressed="false">Entrepreneuriat</button>
+        <button type="button" data-filter="flux" aria-pressed="false">Supply chain &amp; production</button>
+        <button type="button" data-filter="maths" aria-pressed="false">Mathématiques appliquées</button>
+        <button type="button" data-filter="numérique" aria-pressed="false">Numérique &amp; IA</button>
+        <button type="button" data-filter="mécanique" aria-pressed="false">Mécanique</button>
+      </div>
+
+      <div class="grid" id="catalogue">
+        <article class="project reveal" data-id="city" data-slug="projet/city-eyes" data-topics="création">
+          <div class="cover">
+            <img src="assets/city.webp" width="625" height="416" alt="Avenue urbaine à Casablanca" loading="lazy" decoding="async">
+          </div>
+          <div class="meta-row">
+            <span class="meta">01 &nbsp; / &nbsp; Entrepreneuriat</span>
+            <a class="live-link" href="https://projet-nexalog.github.io/city-eyes-site/" target="_blank" rel="noopener noreferrer">Site live <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          </div>
+          <h3 class="project-name">
+            <a class="case-trigger" href="#projet/city-eyes" aria-haspopup="dialog"><span>CITY EYES</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          </h3>
+          <p class="card-note">Relier un signalement citoyen à l’intervention des services techniques à Casablanca.</p>
+        </article>
+
+        <article class="project reveal" data-id="nexalog" data-slug="projet/nexalog-ai" data-topics="flux numérique">
+          <div class="cover">
+            <img src="assets/nexalog-cover.webp" width="625" height="416" alt="Allée d’entrepôt logistique" loading="lazy" decoding="async">
+          </div>
+          <div class="meta-row">
+            <span class="meta">02 &nbsp; / &nbsp; Supply chain</span>
+            <a class="live-link" href="https://nexalog-team.github.io/NexaLog_AI/" target="_blank" rel="noopener noreferrer">Démo live <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          </div>
+          <h3 class="project-name">
+            <a class="case-trigger" href="#projet/nexalog-ai" aria-haspopup="dialog"><span>NexaLog AI</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          </h3>
+          <p class="card-note">Tour de contrôle WMS et TMS pour remonter à l’origine d’un retard de commande.</p>
+        </article>
+
+        <article class="project reveal" data-id="somnolence" data-slug="projet/somnolence" data-topics="maths numérique">
+          <div class="cover">
+            <img src="assets/somnolence.webp" width="618" height="410" alt="Détail d’un œil humain" loading="lazy" decoding="async">
+          </div>
+          <div class="meta-row">
+            <span class="meta">03 &nbsp; / &nbsp; Mathématiques appliquées</span>
+          </div>
+          <h3 class="project-name">
+            <a class="case-trigger" href="#projet/somnolence" aria-haspopup="dialog"><span>Détection de somnolence</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          </h3>
+          <p class="card-note">Mesure géométrique EAR sous Python et commande d’arrêt moteur via Arduino.</p>
+        </article>
+
+        <article class="project reveal" data-id="four" data-slug="projet/four-industriel" data-topics="numérique">
+          <div class="cover">
+            <img src="assets/four.webp" width="760" height="504" alt="Four industriel" loading="lazy" decoding="async">
+          </div>
+          <div class="meta-row">
+            <span class="meta">04 &nbsp; / &nbsp; IoT industriel</span>
+          </div>
+          <h3 class="project-name">
+            <a class="case-trigger" href="#projet/four-industriel" aria-haspopup="dialog"><span>Jumeau numérique d’un four</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          </h3>
+          <p class="card-note">Supervision temps réel MQTT, Node-RED et jumeau 3D avec retour d’état confirmé.</p>
+        </article>
+
+        <article class="project reveal" data-id="qualite" data-slug="projet/inspecteur-qualite" data-topics="numérique mécanique">
+          <div class="cover">
+            <img src="assets/qualite.webp" width="618" height="410" alt="Contrôle métrologique d’une pièce usinée" loading="lazy" decoding="async">
+          </div>
+          <div class="meta-row">
+            <span class="meta">05 &nbsp; / &nbsp; Apprentissage automatique</span>
+          </div>
+          <h3 class="project-name">
+            <a class="case-trigger" href="#projet/inspecteur-qualite" aria-haspopup="dialog"><span>Inspecteur qualité</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          </h3>
+          <p class="card-note">Classification de défauts de surface sur 1 600 pièces et analyse de la matrice d’erreurs.</p>
+        </article>
+
+        <article class="project reveal" data-id="coldlink" data-slug="projet/coldlink-maroc" data-topics="flux numérique">
+          <div class="cover">
+            <img src="assets/coldlink.webp" width="760" height="506" alt="Quai logistique frigorifique" loading="lazy" decoding="async">
+          </div>
+          <div class="meta-row">
+            <span class="meta">06 &nbsp; / &nbsp; Power BI · Logistique</span>
+          </div>
+          <h3 class="project-name">
+            <a class="case-trigger" href="#projet/coldlink-maroc" aria-haspopup="dialog"><span>ColdLink Maroc</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          </h3>
+          <p class="card-note">Croisement du taux OTIF et des relevés thermiques pour piloter la chaîne du froid.</p>
+        </article>
+
+        <article class="project reveal" data-id="atlas" data-slug="projet/atlas-optics" data-topics="flux">
+          <div class="cover">
+            <img src="assets/atlas.webp" width="760" height="504" alt="Bloc optique automobile LED" loading="lazy" decoding="async">
+          </div>
+          <div class="meta-row">
+            <span class="meta">07 &nbsp; / &nbsp; Planification de production</span>
+          </div>
+          <h3 class="project-name">
+            <a class="case-trigger" href="#projet/atlas-optics" aria-haspopup="dialog"><span>Atlas Optics Maroc</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          </h3>
+          <p class="card-note">Nomenclature multiniveau et calcul des besoins nets pour 1 500 blocs optiques.</p>
+        </article>
+
+        <article class="project reveal" data-id="optimisation" data-slug="projet/plan-de-production" data-topics="maths flux">
+          <div class="cover">
+            <img src="assets/optimisation.webp" width="618" height="410" alt="Pièces mécaniques usinées en série" loading="lazy" decoding="async">
+          </div>
+          <div class="meta-row">
+            <span class="meta">08 &nbsp; / &nbsp; Recherche opérationnelle</span>
+          </div>
+          <h3 class="project-name">
+            <a class="case-trigger" href="#projet/plan-de-production" aria-haspopup="dialog"><span>Plan de production</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          </h3>
+          <p class="card-note">Optimisation entière Branch and Bound sous contraintes machine et matière.</p>
+        </article>
+
+        <article class="project reveal" data-id="euro" data-slug="projet/euro-ceramica" data-topics="maths flux">
+          <div class="cover">
+            <img src="assets/euro.webp" width="760" height="504" alt="Flux industriel en atelier céramique" loading="lazy" decoding="async">
+          </div>
+          <div class="meta-row">
+            <span class="meta">09 &nbsp; / &nbsp; Simulation des flux</span>
+          </div>
+          <h3 class="project-name">
+            <a class="case-trigger" href="#projet/euro-ceramica" aria-haspopup="dialog"><span>Euro Ceramica</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          </h3>
+          <p class="card-note">16 000 simulations Monte Carlo comparant chariot, Kanban et véhicule autoguidé.</p>
+        </article>
+
+        <article class="project reveal" data-id="grai" data-slug="projet/atlaspompes" data-topics="flux">
+          <div class="cover">
+            <img src="assets/grai.webp" width="618" height="410" alt="Batterie de pompes industrielles" loading="lazy" decoding="async">
+          </div>
+          <div class="meta-row">
+            <span class="meta">10 &nbsp; / &nbsp; Pilotage industriel</span>
+          </div>
+          <h3 class="project-name">
+            <a class="case-trigger" href="#projet/atlaspompes" aria-haspopup="dialog"><span>AtlasPompes</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          </h3>
+          <p class="card-note">Diagnostic décisionnel par grille GRAI entre achats, planification et maintenance.</p>
+        </article>
+
+        <article class="project reveal" data-id="poulie" data-slug="projet/poulie" data-topics="mécanique maths">
+          <div class="cover">
+            <img src="assets/poulie.webp" width="760" height="504" alt="Poulie mécanique en acier" loading="lazy" decoding="async">
+          </div>
+          <div class="meta-row">
+            <span class="meta">11 &nbsp; / &nbsp; Calcul mécanique</span>
+          </div>
+          <h3 class="project-name">
+            <a class="case-trigger" href="#projet/poulie" aria-haspopup="dialog"><span>Analyse d’une poulie</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          </h3>
+          <p class="card-note">Étude statique par éléments finis sous Abaqus et localisation des contraintes au moyeu.</p>
+        </article>
       </div>
     </section>
 
     <section id="profil" class="section">
-      <img class="portrait reveal" src="assets/portrait.png" width="1122" height="1402" alt="Abdessamad Ridani" loading="lazy">
+      <div class="portrait-frame reveal">
+        <img class="portrait" src="assets/portrait.webp" width="748" height="934" alt="Abdessamad Ridani" loading="lazy" decoding="async">
+      </div>
       <div class="bio reveal">
         <h2 class="label">À propos</h2>
         <p class="quote">J’ai commencé par fabriquer des <em>pièces.</em> Aujourd’hui, j’étudie aussi <em>le chemin</em> qu’elles parcourent dans l’usine.</p>
-        <p>En atelier, j’ai appris à lire un plan, à usiner une pièce et à contrôler ses dimensions. À Mundiapolis, je travaille sur d’autres questions. Quand faut-il lancer un lot ? Où se forme la file d’attente ? Que peut-on changer pour la réduire ?</p>
-        <a class="pill" href="assets/CV-Abdessamad-Ridani.pdf" target="_blank" rel="noopener">Consulter mon CV <span><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+        <p>En atelier, chez Sotrafret puis Issam Fer Afrique, j’ai appris à lire un plan, brider une pièce, conduire l’usinage et contrôler les cotes. À l’Université Mundiapolis, je prolonge ce regard vers l’organisation industrielle : quand lancer un lot, où se forme l’attente et comment synchroniser matière, machines et livraison.</p>
+        <a class="pill" href="assets/CV-Abdessamad-Ridani.pdf" target="_blank" rel="noopener noreferrer">Consulter mon CV <span><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
       </div>
     </section>
 
     <section id="parcours" class="section">
-      <div class="heading reveal"><h2>Mon <em>parcours</em></h2></div>
+      <div class="heading reveal">
+        <h2>Mon <em>parcours</em></h2>
+        <span class="label">Casablanca · 2022 — 2028</span>
+      </div>
       <div class="resume">
-        <h3 class="label">Formation</h3>
-        <div>
+        <h3 class="label reveal">Formation</h3>
+        <div class="reveal">
           <details open>
             <summary><span>Université Mundiapolis</span><small>2025 — 2028</small></summary>
-            <p>Cycle ingénieur en génie industriel à Casablanca. Diplôme prévu en 2028. Je travaille notamment sur la gestion de production, la simulation des flux et l’amélioration continue.</p>
+            <p>Cycle d’ingénieur en génie industriel à Casablanca (2e année, Bac+4, diplôme prévu en 2028). Gestion de production, <a href="#projet/atlas-optics" class="inline-case">planification MRP chez Atlas Optics</a>, simulation des flux et amélioration continue.</p>
           </details>
           <details>
             <summary><span>OFPPT · ISIM Mohammedia</span><small>2023 — 2025</small></summary>
-            <p>Diplôme de technicien spécialisé en méthodes en fabrication mécanique. Lecture de plans, gammes d’usinage, tournage, fraisage et métrologie.</p>
+            <p>Diplôme de technicien spécialisé en méthodes en fabrication mécanique (Bac+2). Lecture de plans, gammes d’usinage, tournage, fraisage, programmation ISO et métrologie.</p>
+          </details>
+          <details>
+            <summary><span>Studienkolleg · SIG</span><small>2023</small></summary>
+            <p>Formation préparatoire aux études supérieures allemandes.</p>
+          </details>
+          <details>
+            <summary><span>Baccalauréat Sciences Physiques</span><small>2022</small></summary>
+            <p>Lycée Moulay Youssef, Tit Mellil, Casablanca.</p>
           </details>
         </div>
-        <h3 class="label">Expérience en atelier</h3>
-        <div>
+
+        <h3 class="label reveal">Expérience en atelier</h3>
+        <div class="reveal">
           <details>
             <summary><span>Issam Fer Afrique</span><small>Juin — sept. 2025</small></summary>
-            <p>Trois mois de stage en fabrication mécanique. J’ai participé à la fabrication de pièces en réalisant des opérations d’usinage sur des machines-outils conventionnelles.</p>
+            <p>Stage de trois mois en fabrication mécanique. Opérations d’usinage sur machines-outils conventionnelles et participation à la réalisation de pièces industrielles en atelier.</p>
           </details>
           <details>
             <summary><span>Sotrafret SARL</span><small>Janv. 2025</small></summary>
-            <p>Lors de ce stage d’un mois, j’ai fabriqué un vé réglable pour positionner des pièces mécaniques, puis présenté sa réalisation en soutenance.</p>
+            <p>Stage d’un mois en fabrication mécanique : fabrication complète d’un vé réglable destiné au positionnement de pièces cylindriques, présenté lors de la soutenance. <a href="#atelier">Voir le vé réglable</a></p>
           </details>
         </div>
-        <h3 class="label">Compétences</h3>
-        <div>
+
+        <h3 class="label reveal">Compétences</h3>
+        <div class="reveal">
           <details>
             <summary><span>Méthodes &amp; conception</span></summary>
-            <p>Conception mécanique avec CATIA V5 et SolidWorks, analyse par éléments finis sous Abaqus, programmation ISO et préparation de gammes d’usinage.</p>
+            <p>CATIA V5, SolidWorks, calcul par éléments finis sous <a href="#projet/poulie" class="inline-case">Abaqus (étude d’une poulie)</a>, tournage et fraisage conventionnels, usinage CNC, programmation ISO (G-code), gammes d’usinage et métrologie.</p>
           </details>
           <details>
-            <summary><span>Production &amp; données</span></summary>
-            <p>Planification des besoins matières, gestion des stocks, cartographie des flux de valeur (VSM), Kanban et SMED. Analyse de données avec Excel, Power BI et Python.</p>
+            <summary><span>Production, Lean &amp; données</span></summary>
+            <p>PIC, PDP, CBN/MRP, ordonnancement, ERP, WMS et TMS. Lean Manufacturing (VSM, 5S, Kaizen, SMED, PDCA, Kanban, TRS/OEE, Takt Time). Analyse de données avec Excel, <a href="#projet/coldlink-maroc" class="inline-case">Power BI (ColdLink Maroc)</a>, Python et IoT industriel.</p>
+          </details>
+          <details>
+            <summary><span>Langues</span></summary>
+            <p>Arabe (langue maternelle), Français (B2), Allemand (B2 déclaré · certification ÖSD B1 obtenue en juillet 2025) et Anglais (B1).</p>
           </details>
         </div>
+      </div>
+    </section>
+
+    <section id="atelier" class="section">
+      <div class="heading reveal">
+        <h2>En <em>atelier</em></h2>
+        <span class="label">Opérateur en usinage</span>
+      </div>
+
+      <div class="feature reveal">
+        <a class="feature-photo" href="assets/ve-reglable.jpeg" target="_blank" rel="noopener noreferrer" aria-label="Agrandir la photo du vé réglable">
+          <img src="assets/ve-reglable.jpeg" width="506" height="900" alt="Vé réglable usiné, posé sur l’étau de la fraiseuse" loading="lazy" decoding="async">
+        </a>
+        <div class="feature-copy">
+          <p class="label">Sotrafret SARL · Janvier 2025</p>
+          <h3>Le vé <em>réglable</em></h3>
+          <p>Comment maintenir une pièce cylindrique sans qu’elle roule ? Pendant mon stage chez Sotrafret, j’ai usiné un vé réglable destiné au positionnement précis des pièces en atelier.</p>
+          <p>Les deux faces inclinées assurent l’appui du cylindre tandis que la rainure inférieure guide le réglage. Une réalisation présentée en soutenance de stage.</p>
+          <a class="pill" href="assets/ve-reglable.jpeg" target="_blank" rel="noopener noreferrer">Voir la photo <span><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+        </div>
+      </div>
+
+      <h3 class="gallery-head reveal">Travaux et photos <em>de stage</em></h3>
+      <div class="grid" id="gallery">
+        <article class="project reveal" data-id="mandrin" data-slug="atelier/mandrin">
+          <div class="work-img"><img src="assets/mandrin.png" width="1472" height="1040" alt="Dessin technique du mandrin à trois mors" loading="lazy" decoding="async"></div>
+          <span class="meta">Méthodes · ISIM</span>
+          <h4 class="project-name"><a class="case-trigger" href="#atelier/mandrin" aria-haspopup="dialog"><span>Mandrin à trois mors</span><svg aria-hidden="true"><use href="#arrow"/></svg></a></h4>
+        </article>
+        <article class="project reveal" data-id="tour" data-slug="atelier/tour">
+          <div class="work-img"><img src="assets/tournage.jpeg" width="675" height="900" alt="Pièce tournée en acier" loading="lazy" decoding="async"></div>
+          <span class="meta">Tournage · Métrologie</span>
+          <h4 class="project-name"><a class="case-trigger" href="#atelier/tour" aria-haspopup="dialog"><span>Tournage et contrôle</span><svg aria-hidden="true"><use href="#arrow"/></svg></a></h4>
+        </article>
+        <article class="project reveal" data-id="roue" data-slug="atelier/roue">
+          <div class="work-img"><img src="assets/roue.jpeg" width="900" height="675" alt="Roue à ailettes en aluminium" loading="lazy" decoding="async"></div>
+          <span class="meta">Fraisage</span>
+          <h4 class="project-name"><a class="case-trigger" href="#atelier/roue" aria-haspopup="dialog"><span>Roue à ailettes</span><svg aria-hidden="true"><use href="#arrow"/></svg></a></h4>
+        </article>
+        <article class="project reveal" data-id="support" data-slug="atelier/support">
+          <div class="work-img"><img src="assets/support.jpeg" width="576" height="768" alt="Support de galet posé sur son plan" loading="lazy" decoding="async"></div>
+          <span class="meta">Dessin &amp; usinage</span>
+          <h4 class="project-name"><a class="case-trigger" href="#atelier/support" aria-haspopup="dialog"><span>Support de galet</span><svg aria-hidden="true"><use href="#arrow"/></svg></a></h4>
+        </article>
+        <article class="project reveal" data-id="guide" data-slug="atelier/guide">
+          <div class="work-img"><img src="assets/guidage.jpeg" width="576" height="768" alt="Rail de guidage fraisé en polymère" loading="lazy" decoding="async"></div>
+          <span class="meta">Fraisage polymère</span>
+          <h4 class="project-name"><a class="case-trigger" href="#atelier/guide" aria-haspopup="dialog"><span>Rail de guidage</span><svg aria-hidden="true"><use href="#arrow"/></svg></a></h4>
+        </article>
+        <article class="project reveal" data-id="plateau" data-slug="atelier/plateau">
+          <div class="work-img"><img src="assets/plateau.jpeg" width="675" height="900" alt="Plateau rotatif assemblé" loading="lazy" decoding="async"></div>
+          <span class="meta">Assemblage</span>
+          <h4 class="project-name"><a class="case-trigger" href="#atelier/plateau" aria-haspopup="dialog"><span>Plateau rotatif</span><svg aria-hidden="true"><use href="#arrow"/></svg></a></h4>
+        </article>
+        <article class="project reveal" data-id="pignon" data-slug="atelier/pignon">
+          <div class="work-img"><img src="assets/pignon.jpeg" width="576" height="768" alt="Roue dentée sur table machine" loading="lazy" decoding="async"></div>
+          <span class="meta">Montage machine</span>
+          <h4 class="project-name"><a class="case-trigger" href="#atelier/pignon" aria-haspopup="dialog"><span>Roue dentée</span><svg aria-hidden="true"><use href="#arrow"/></svg></a></h4>
+        </article>
+        <article class="project reveal" data-id="machines" data-slug="atelier/machines">
+          <div class="work-img"><img src="assets/halle.jpeg" width="675" height="900" alt="Atelier de fabrication mécanique" loading="lazy" decoding="async"></div>
+          <span class="meta">Atelier · Reportage</span>
+          <h4 class="project-name"><a class="case-trigger" href="#atelier/machines" aria-haspopup="dialog"><span>Machines et montages</span><svg aria-hidden="true"><use href="#arrow"/></svg></a></h4>
+        </article>
       </div>
     </section>
   </main>
 
   <footer id="contact">
-    <div class="availability"><span class="label">Contact</span><p>Je recherche un stage en alternance de février à juin 2027 en méthodes, planification de production ou amélioration continue.</p></div>
-    <h2><a href="mailto:abdessamad.ridani@gmail.com">Écrivons-<em>nous</em> <svg aria-hidden="true"><use href="#arrow"/></svg></a></h2>
+    <div class="availability reveal">
+      <span class="label">Contact</span>
+      <p>Je recherche un stage en alternance de février à juin 2027 en méthodes, planification de production ou amélioration continue.</p>
+    </div>
+    <h2 class="reveal">
+      <a href="mailto:abdessamad.ridani@gmail.com">Écrivons-<em>nous</em> <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    </h2>
     <div class="links">
       <a href="mailto:abdessamad.ridani@gmail.com">abdessamad.ridani@gmail.com</a>
-      <a href="https://www.linkedin.com/in/abdessamad-ridani-55135a310/" target="_blank" rel="noopener">LinkedIn <svg aria-hidden="true"><use href="#arrow"/></svg></a>
-      <a href="assets/CV-Abdessamad-Ridani.pdf" target="_blank" rel="noopener">CV (PDF) <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a href="https://www.linkedin.com/in/abdessamad-ridani-55135a310/" target="_blank" rel="noopener noreferrer">LinkedIn <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a href="assets/CV-Abdessamad-Ridani.pdf" target="_blank" rel="noopener noreferrer">CV (PDF) <svg aria-hidden="true"><use href="#arrow"/></svg></a>
       <a href="#accueil">Retour en haut <svg aria-hidden="true"><use href="#down"/></svg></a>
     </div>
   </footer>
 
-  <dialog aria-labelledby="project-title">
-    <div class="toolbar"><span class="label" id="category"></span><button class="close" aria-label="Fermer la fiche" autofocus><svg aria-hidden="true"><path d="M3 3 17 17M17 3 3 17"/></svg></button></div>
-    <article>
-      <h2 id="project-title"></h2>
+  <a class="to-top" href="#accueil" aria-label="Retour en haut" hidden>
+    <svg viewBox="0 0 50 50" aria-hidden="true">
+      <circle cx="25" cy="25" r="23" pathLength="1"/>
+      <path d="M25 35V15M17 23l8-8 8 8"/>
+    </svg>
+  </a>
+
+  <div class="pointer" aria-hidden="true">
+    <span class="pointer-text">Voir</span>
+    <svg><use href="#arrow"/></svg>
+  </div>
+
+  <dialog id="case" aria-labelledby="project-title">
+    <div class="toolbar">
+      <span class="label" id="category"></span>
+      <div class="stepper">
+        <button type="button" class="prev-case" aria-label="Fiche précédente"><svg aria-hidden="true"><use href="#down"/></svg></button>
+        <span id="position"></span>
+        <button type="button" class="next-case" aria-label="Fiche suivante"><svg aria-hidden="true"><use href="#down"/></svg></button>
+      </div>
+      <button type="button" class="close" aria-label="Fermer la fiche" autofocus><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M3 3 17 17M17 3 3 17"/></svg></button>
+    </div>
+    <div class="case-art" aria-hidden="true"></div>
+    <article class="case-body">
+      <h2 id="project-title" aria-live="polite"></h2>
       <div id="description"></div>
-      <button class="next">Projet suivant <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      <button type="button" class="next"><span>Projet suivant</span> <svg aria-hidden="true"><use href="#arrow"/></svg></button>
     </article>
   </dialog>
 
-  <template id="atlas">
-    <p class="lead">Comment planifier la fabrication de 1 500 blocs optiques LED en huit semaines ?</p>
-    <p>Pour cette étude de cas fictive en équipe, nous avons décomposé le phare en sous-ensembles, puis établi un programme directeur de production de cinq lots de 300 unités.</p>
-    <p>La vis M4 apparaît deux fois dans la nomenclature. Il en faut quatre pour l’assemblage final et deux pour le module LED. Nous avons regroupé les deux besoins avant de tenir compte du stock et des délais de livraison.</p>
-    <figure><a href="assets/nomenclature.png" target="_blank" rel="noopener"><img src="assets/nomenclature.png" alt="Nomenclature à trois niveaux du bloc optique LED, agrandir dans un nouvel onglet"></a><figcaption>Extrait du projet collectif · Nomenclature du bloc optique LED</figcaption></figure>
+  <dialog id="viewer" aria-label="Vue agrandie">
+    <div class="zoom-bar" role="group" aria-label="Zoom">
+      <button type="button" data-zoom="-1" aria-label="Réduire">−</button>
+      <button type="button" data-zoom="0" aria-label="Taille réelle">100 %</button>
+      <button type="button" data-zoom="1" aria-label="Agrandir">+</button>
+    </div>
+    <button type="button" class="dismiss" aria-label="Fermer l’image" autofocus><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 3 17 17M17 3 3 17"/></svg></button>
+    <div class="viewer-pane"><img alt=""></div>
+    <a class="viewer-orig" target="_blank" rel="noopener noreferrer">Ouvrir l’original <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+  </dialog>
+
+  <!-- Fiches projets -->
+  <template id="city">
+    <p class="lead">Deux voisins signalent le même lampadaire en panne. Comment éviter deux interventions ?</p>
+    <div class="case-links">
+      <a class="cta-solid" href="https://projet-nexalog.github.io/city-eyes-site/" target="_blank" rel="noopener noreferrer">Visiter CITY EYES <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a class="cta-outline" href="https://projet-nexalog.github.io/city-eyes-site/#simulateur" target="_blank" rel="noopener noreferrer">Carte &amp; simulation 3D <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+    <p>À quatre, nous avons imaginé CITY EYES pour relier les habitants de Casablanca aux services techniques. Le parcours tient en quatre gestes : choisir une catégorie, photographier l’anomalie, la localiser sur la carte puis suivre l’état d’avancement du dossier. Le regroupement des signalements proches aide les équipes à repérer les doublons.</p>
+    <figure>
+      <a href="assets/city-map.webp" target="_blank" rel="noopener noreferrer"><img src="assets/city-map.webp" width="1252" height="504" alt="Carte de démonstration CITY EYES et fiche d’incident fictive à Hay Hassani"></a>
+      <figcaption>Carte interactive de démonstration · Signalement fictif à Hay Hassani avec statut en attente.</figcaption>
+    </figure>
+    <p>Pour financer un outil gratuit côté citoyen, nous avons étudié un modèle d’abonnement destiné aux collectivités et entreprises locales, à valider par un essai pilote sur un quartier. Les incidents affichés sur la carte restent simulés.</p>
   </template>
+
+  <template id="nexalog">
+    <p class="lead">Une commande prend du retard. Faut-il chercher du côté du stock, de la préparation ou du transport ?</p>
+    <div class="case-links">
+      <a class="cta-solid" href="https://nexalog-team.github.io/NexaLog_AI/" target="_blank" rel="noopener noreferrer">Ouvrir la démo NexaLog AI <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+    <p>Dans ce démonstrateur universitaire conçu en équipe pour NexaShop, nous avons rapproché le système de gestion d’entrepôt (WMS) et le système de gestion du transport (TMS) au sein d’une tour de contrôle unique.</p>
+    <figure>
+      <a href="assets/nexalog.webp" target="_blank" rel="noopener noreferrer"><img src="assets/nexalog.webp" width="1360" height="850" alt="Tableau de bord NexaLog AI sur jeu de données fictif"></a>
+      <figcaption>Tableau de bord de démonstration · Jeu de données simulé NexaShop.</figcaption>
+    </figure>
+    <p>Depuis le tableau de bord, la visite remonte du statut d’une commande vers la disponibilité des stocks réservés, puis compare la ponctualité des transporteurs afin de distinguer une rupture interne d’un retard après expédition.</p>
+  </template>
+
+  <template id="somnolence">
+    <p class="lead">Comment mesurer la fermeture des yeux sur une maquette et déclencher l’arrêt des moteurs ?</p>
+    <p>À trois, nous avons relié traitement d’image et commande matérielle. En Python, OpenCV lit le flux vidéo et dlib repère six points autour de chaque œil. Le rapport géométrique EAR — moyenne des deux hauteurs divisée par la largeur de l’œil — chute dès que les paupières se ferment.</p>
+    <figure>
+      <a href="assets/somnolence.png" target="_blank" rel="noopener noreferrer"><img src="assets/somnolence.png" width="546" height="213" alt="Repères géométriques EAR sur œil ouvert et œil fermé"></a>
+      <figcaption>Repères utilisés pour calculer le rapport EAR entre œil ouvert et œil fermé.</figcaption>
+    </figure>
+    <p>Lorsque la mesure reste sous le seuil pendant plusieurs images consécutives, une commande part vers la carte Arduino : l’alarme sonore retentit et les moteurs de la maquette s’arrêtent. Prototype pédagogique sans validation routière.</p>
+  </template>
+
   <template id="four">
-    <p class="lead">Comment savoir si le four a réellement démarré après une commande à distance ?</p>
-    <p>J’ai coordonné l’intégration d’un prototype à cinq, de l’acquisition des mesures jusqu’à leur affichage dans une scène 3D. Les messages transitent par MQTT. Node-RED traite les données et les enregistre dans un fichier CSV.</p>
-    <p>L’interface distingue la commande envoyée de l’état confirmé par le four. Elle affiche aussi la température, l’humidité et la position de la porte. La validation sur capteurs physiques reste à compléter.</p>
-    <figure><a href="assets/four.png" target="_blank" rel="noopener"><img src="assets/four.png" alt="Écran du jumeau numérique avec retour d’état du four, agrandir dans un nouvel onglet"></a><figcaption>Capture du prototype · Projet IoT du groupe G3</figcaption></figure>
+    <p class="lead">La commande de démarrage est partie. Comment savoir si le four a réellement démarré ?</p>
+    <p>J’ai coordonné l’intégration de ce prototype au sein d’une équipe de cinq. L’enjeu central consistait à séparer l’envoi d’une consigne de la confirmation réelle renvoyée par le poste.</p>
+    <div class="stages" role="tablist" aria-label="Étapes du retour d’état">
+      <button type="button" role="tab" aria-selected="true" data-stage="0">01 · Commande envoyée</button>
+      <button type="button" role="tab" aria-selected="false" data-stage="1">02 · Retour d’état</button>
+      <button type="button" role="tab" aria-selected="false" data-stage="2">03 · Affichage 3D</button>
+    </div>
+    <p class="stage-note" aria-live="polite">En bas à droite, la commande de démarrage transmet une requête MQTT — le clic seul ne confirme jamais l’état du four.</p>
+    <figure>
+      <a href="assets/four.png" target="_blank" rel="noopener noreferrer"><img src="assets/four.png" width="1918" height="958" alt="Interface du jumeau numérique du four industriel"></a>
+      <figcaption>Capture du prototype IoT · Groupe G3 · Température, humidité, porte et état confirmé.</figcaption>
+    </figure>
+    <p>Les mesures transitent par MQTT, sont traitées par Node-RED puis archivées en CSV pour reconstituer tout incident. La validation complète sur capteurs physiques et pertes réseau reste à mener.</p>
   </template>
+
+  <template id="qualite">
+    <p class="lead">Quelles rayures échappent encore au contrôle automatique parmi 320 pièces de test ?</p>
+    <p>Sur un jeu de 1 600 pièces (dont 320 réservées au test final), nous avons comparé quatre modèles pour classer les surfaces conformes, les rayures et les piqûres. La régression logistique a été retenue en équilibrant le poids des trois classes.</p>
+    <figure>
+      <a href="assets/qualite.png" target="_blank" rel="noopener noreferrer"><img src="assets/qualite.png" width="962" height="400" alt="Matrice de confusion des défauts de surface"></a>
+      <figcaption>Matrice d’évaluation · Lignes : classes réelles · Colonnes : classes prédites.</figcaption>
+    </figure>
+    <p>Sur 214 pièces défectueuses, le modèle en détecte 202. Les 12 pièces acceptées à tort portent toutes une rayure, tandis que 27 pièces conformes sont rejetées. Un contrôle comparé avec un inspecteur sur nouveaux lots reste nécessaire avant déploiement.</p>
+  </template>
+
+  <template id="coldlink">
+    <p class="lead">Une livraison ponctuelle respecte-t-elle pour autant la chaîne du froid ?</p>
+    <p>Le rapport Power BI ColdLink Maroc croise deux lectures complémentaires : le taux OTIF (commandes livrées intégralement et à l’heure) et la conformité thermique sur toute la tournée.</p>
+    <p>Depuis la vue Transport, l’analyse descend vers la comparaison des véhicules dans Flotte, puis isole chaque livraison selon la plage prescrite du produit, le pic observé et la durée des dépassements.</p>
+    <dl class="facts">
+      <div><dt>Transport</dt><dd>Taux OTIF et coût par livraison</dd></div>
+      <div><dt>Chaîne du froid</dt><dd>Fréquence et durée des écarts</dd></div>
+      <div><dt>Flotte</dt><dd>Alertes véhicules et coût au kilomètre</dd></div>
+    </dl>
+  </template>
+
+  <template id="atlas">
+    <p class="lead">Comment planifier 1 500 blocs optiques LED en huit semaines sans manquer de composants communs ?</p>
+    <p>Pour cette étude de cas fictive en équipe, nous avons décomposé le phare automobile en sous-ensembles et bâti un programme directeur de production (PDP) de cinq lots de 300 unités.</p>
+    <figure>
+      <a href="assets/nomenclature.png" target="_blank" rel="noopener noreferrer"><img src="assets/nomenclature.png" width="1450" height="816" alt="Nomenclature multiniveau du bloc optique LED"></a>
+      <figcaption>Nomenclature à trois niveaux · La vis M4 (réf. 30300) intervient aux niveaux final (×4) et module LED (×2).</figcaption>
+    </figure>
+    <p>Chaque phare consomme six vis M4 au total, soit 1 800 par lot et 9 000 sur l’horizon complet. Nous avons agrégé ces besoins bruts avant de déduire les stocks disponibles et de recaler les ordres d’achat selon les délais fournisseurs.</p>
+  </template>
+
+  <template id="optimisation">
+    <p class="lead">Quel assortiment entier de pièces maximise le bénéfice avec 24 heures machine et 6 kg de matière ?</p>
+    <fieldset class="mix">
+      <legend>Simuler une capacité</legend>
+      <div class="sliders">
+        <label>
+          <span class="slider-head"><span>Temps machine</span><output for="hours">24 h</output></span>
+          <input id="hours" type="range" min="4" max="48" value="24">
+        </label>
+        <label>
+          <span class="slider-head"><span>Matière disponible</span><output for="material">6 kg</output></span>
+          <input id="material" type="range" min="1" max="15" value="6">
+        </label>
+      </div>
+      <div class="mix-output">
+        <p class="result" aria-live="polite"></p>
+        <p class="usage" aria-live="polite"></p>
+        <div class="meters" aria-hidden="true">
+          <div class="meter"><span>Heures</span><div class="track"><i class="fill-h"></i></div></div>
+          <div class="meter"><span>Matière</span><div class="track"><i class="fill-m"></i></div></div>
+        </div>
+        <button type="button" class="reset-plan">Réinitialiser (24 h · 6 kg)</button>
+      </div>
+    </fieldset>
+    <p>Une pièce A rapporte 500 DH (6 h, 1 kg) ; une pièce B rapporte 600 DH (4 h, 2 kg). Dans l’étude académique, la méthode Branch and Bound élague les sous-problèmes non rentables. Le simulateur ci-dessus évalue directement chaque combinaison entière réalisable : à 24 h et 6 kg, 2 A et 2 B dégagent 2 200 DH théoriques en 20 h et 6 kg.</p>
+  </template>
+
   <template id="euro">
-    <p class="lead">Pour réduire l’attente à la sortie du four, faut-il changer de véhicule ou mieux organiser les départs ?</p>
-    <p>En binôme, nous avons modélisé le transfert des carreaux vers le tri. Nous avons comparé quatre scénarios sur 16 000 simulations de 72 heures, avec un chariot ou un véhicule autoguidé et différentes règles de départ.</p>
-    <p>En régime variable, le délai moyen simulé passe de 91,72 à 78,31 minutes avec un chariot et une réservation Kanban. Le véhicule autoguidé avec Kanban atteint 75,29 minutes. Nous avons proposé de tester d’abord la réservation avec le chariot existant.</p>
-    <figure><a href="assets/simulation.png" target="_blank" rel="noopener"><img src="assets/simulation.png" alt="Comparaison des volumes simulés de pièces dérivées, agrandir dans un nouvel onglet"></a><figcaption>Extrait du rapport · Les volumes dérivés augmentent quand la demande varie. Résultats simulés à vérifier sur site.</figcaption></figure>
+    <p class="lead">À la sortie du four, faut-il changer de chariot ou mieux organiser les départs ?</p>
+    <p>En binôme, nous avons modélisé le transfert des carreaux entre le four et le tri sur 16 000 simulations Monte Carlo de 72 heures, dans deux régimes de demande (constante et variable à ±15 %).</p>
+    <div class="bars">
+      <h3>Délai moyen simulé · Demande variable</h3>
+      <div class="bar-row"><span class="bar-label">Chariot sans réservation</span><b>91,72 min</b><div class="bar-track"><i style="--w:91.72%"></i></div></div>
+      <div class="bar-row"><span class="bar-label">Chariot avec Kanban</span><b>78,31 min</b><div class="bar-track"><i style="--w:78.31%"></i></div></div>
+      <div class="bar-row"><span class="bar-label">Véhicule autoguidé + Kanban</span><b>75,29 min</b><div class="bar-track"><i style="--w:75.29%"></i></div></div>
+      <small>Échelle de 0 à 100 minutes · Simulations à périmètre identique</small>
+    </div>
+    <p>La réservation Kanban sur le chariot existant réduit déjà le délai moyen simulé de 13,41 minutes, contre 3,02 minutes supplémentaires pour le véhicule autoguidé. Nous avons recommandé de valider d’abord l’organisation Kanban par chronométrage en atelier avant tout investissement matériel.</p>
+    <figure>
+      <a href="assets/simulation.png" target="_blank" rel="noopener noreferrer"><img src="assets/simulation.png" width="1054" height="526" alt="Comparaison des volumes simulés de pièces dérivées"></a>
+      <figcaption>Indicateur complémentaire · Volumes journaliers de pièces dérivées selon le régime de demande.</figcaption>
+    </figure>
   </template>
+
+  <template id="grai">
+    <p class="lead">Comment éviter de lancer un ordre de fabrication sans ses composants ?</p>
+    <p>Dans le cas fictif d’AtlasPompes, les achats et la production fonctionnaient sur des horizons disjoints. À trois, nous avons cartographié le système de pilotage avec la grille GRAI pour relier chaque décision à son responsable, son horizon et sa fréquence de révision.</p>
+    <figure>
+      <a href="assets/atlaspompes.png" target="_blank" rel="noopener noreferrer"><img src="assets/atlaspompes.png" width="1275" height="649" alt="Grille GRAI AtlasPompes et liens manquants"></a>
+      <figcaption>Extrait de la grille GRAI · Ruptures de liaison entre planification, achats et maintenance.</figcaption>
+    </figure>
+    <p>L’analyse tactique met en évidence l’absence de lien direct entre le plan de production et les commandes matières, ainsi qu’un vide sur la maintenance préventive. Nous avons proposé d’indexer les achats sur le PDP avec révision quotidienne sur deux semaines glissantes.</p>
+  </template>
+
   <template id="poulie">
-    <p class="lead">Où se concentrent les contraintes dans une poulie en acier ?</p>
-    <p>Nous avons construit le modèle 3D par révolution d’une esquisse, défini les appuis et les efforts, puis maillé la pièce pour une analyse statique sous Abaqus.</p>
-    <p>Dans ce modèle, la contrainte maximale de von Mises atteint 10,15 MPa au niveau du moyeu. Pour vérifier que cette valeur dépend peu de la taille des éléments, il faudrait affiner le maillage et comparer les résultats.</p>
-    <figure><a href="assets/contraintes.png" target="_blank" rel="noopener"><img src="assets/contraintes.png" alt="Carte des contraintes de von Mises dans le moyeu, agrandir dans un nouvel onglet"></a><figcaption>Capture Abaqus · Étude par éléments finis réalisée en binôme</figcaption></figure>
+    <p class="lead">Où se concentrent les contraintes dans une poulie en acier sous charge ?</p>
+    <p>En binôme, nous avons modélisé la géométrie par révolution d’esquisse sous Abaqus, appliqué les propriétés de l’acier, les conditions aux limites et les efforts, puis résolu le calcul statique.</p>
+    <figure>
+      <a href="assets/contraintes.png" target="_blank" rel="noopener noreferrer"><img src="assets/contraintes.png" width="1120" height="406" alt="Carte des contraintes de von Mises dans la poulie sous Abaqus"></a>
+      <figcaption>Carte de von Mises · Concentration maximale au bord de l’alésage central du moyeu.</figcaption>
+    </figure>
+    <p>Le pic atteint 10,15 MPa au niveau du moyeu. Pour confirmer l’indépendance de cette valeur vis-à-vis de la taille des éléments, un affinement local du maillage au moyeu reste la prochaine vérification à mener.</p>
+  </template>
+
+  <!-- Fiches atelier -->
+  <template id="mandrin">
+    <p class="lead">Préparer la fabrication complète d’un mandrin à trois mors à partir du dessin d’ensemble.</p>
+    <p>Projet de fin de formation à l’ISIM Mohammedia : nomenclature, gamme d’usinage, contrats de phase, séquence d’assemblage et procédure de contrôle dimensionnel et de faux-rond.</p>
+    <figure>
+      <a href="assets/mandrin.png" target="_blank" rel="noopener noreferrer"><img src="assets/mandrin.png" width="1472" height="1040" alt="Dessin technique du mandrin à trois mors"></a>
+      <figcaption>Dessin technique d’ensemble du mandrin à trois mors.</figcaption>
+    </figure>
+  </template>
+
+  <template id="tour">
+    <p class="lead">Usinage sur tour conventionnel et contrôle dimensionnel aux instruments de métrologie.</p>
+    <p>Lecture conjointe du profil extérieur et de l’alésage intérieur, vérifiés au pied à coulisse, au micromètre et à l’alésomètre face aux tolérances du plan.</p>
+    <div class="pairs">
+      <figure><a href="assets/tournage.jpeg" target="_blank" rel="noopener noreferrer"><img src="assets/tournage.jpeg" width="675" height="900" alt="Profil extérieur de la pièce tournée"></a><figcaption>Profil extérieur après tournage.</figcaption></figure>
+      <figure><a href="assets/alesage.jpeg" target="_blank" rel="noopener noreferrer"><img src="assets/alesage.jpeg" width="675" height="900" alt="Vue axiale de l’alésage"></a><figcaption>Vue axiale de l’alésage contrôlé.</figcaption></figure>
+    </div>
+  </template>
+
+  <template id="roue">
+    <p class="lead">Fraisage en aluminium : du montage sur machine à la pièce déposée.</p>
+    <p>Comparaison entre la mise en position sur machine et la géométrie obtenue au niveau du moyeu central et des évidements entre ailettes.</p>
+    <div class="pairs">
+      <figure><a href="assets/roue.jpeg" target="_blank" rel="noopener noreferrer"><img src="assets/roue.jpeg" width="900" height="675" alt="Roue en aluminium après usinage"></a><figcaption>Roue en aluminium après fraisage.</figcaption></figure>
+      <figure><a href="assets/roue-montage.jpeg" target="_blank" rel="noopener noreferrer"><img src="assets/roue-montage.jpeg" width="576" height="768" alt="Roue en position sur la machine"></a><figcaption>Bridage et positionnement sur la machine.</figcaption></figure>
+    </div>
+  </template>
+
+  <template id="support">
+    <p class="lead">Du plan de définition et du modèle 3D à la pièce métallique.</p>
+    <p>Rapprochement direct des perçages de fixation, faces d’appui et oreille d’axe entre le plan papier, la maquette CAO et la pièce usinée.</p>
+    <div class="pairs">
+      <figure><a href="assets/support.jpeg" target="_blank" rel="noopener noreferrer"><img src="assets/support.jpeg" width="576" height="768" alt="Support de galet sur le plan de fabrication"></a><figcaption>Pièce posée sur son plan de fabrication.</figcaption></figure>
+      <figure><a href="assets/modele.jpeg" target="_blank" rel="noopener noreferrer"><img src="assets/modele.jpeg" width="672" height="896" alt="Comparaison avec le modèle 3D"></a><figcaption>Comparaison avec la modélisation 3D.</figcaption></figure>
+    </div>
+  </template>
+
+  <template id="guide">
+    <p class="lead">Fraisage de rainures longitudinales et perçages sur rail polymère.</p>
+    <p>Les vues de dessus et en bout mettent en évidence le profil de guidage, la régularité des deux rainures et les alésages traversants.</p>
+    <div class="pairs">
+      <figure><a href="assets/guidage.jpeg" target="_blank" rel="noopener noreferrer"><img src="assets/guidage.jpeg" width="576" height="768" alt="Rainures fraisées sur le rail"></a><figcaption>Rainures longitudinales fraisées.</figcaption></figure>
+      <figure><a href="assets/section-guide.jpeg" target="_blank" rel="noopener noreferrer"><img src="assets/section-guide.jpeg" width="675" height="900" alt="Profil en bout du rail"></a><figcaption>Vue en bout du profil et des perçages.</figcaption></figure>
+    </div>
+  </template>
+
+  <template id="plateau">
+    <p class="lead">Ensemble mécanique rotatif et répartition des fixations sur couronne.</p>
+    <p>Observation de l’intégration du plateau dans son bâti et du détail d’assemblage de la couronne percée autour de l’axe de rotation.</p>
+    <div class="pairs">
+      <figure><a href="assets/plateau.jpeg" target="_blank" rel="noopener noreferrer"><img src="assets/plateau.jpeg" width="675" height="900" alt="Vue d’ensemble du plateau rotatif"></a><figcaption>Vue d’ensemble dans la structure.</figcaption></figure>
+      <figure><a href="assets/bague.jpeg" target="_blank" rel="noopener noreferrer"><img src="assets/bague.jpeg" width="672" height="896" alt="Détail de la couronne percée"></a><figcaption>Détail de la couronne et des fixations.</figcaption></figure>
+    </div>
+  </template>
+
+  <template id="pignon">
+    <p class="lead">Mise en position d’une roue dentée sur table d’usinage.</p>
+    <p>Photographie de stage détaillant la denture extérieure, le moyeu et l’alésage central lors du montage sur table.</p>
+    <figure>
+      <a href="assets/pignon.jpeg" target="_blank" rel="noopener noreferrer"><img src="assets/pignon.jpeg" width="576" height="768" alt="Roue dentée sur table d’usinage"></a>
+      <figcaption>Roue dentée positionnée sur la table machine.</figcaption>
+    </figure>
+  </template>
+
+  <template id="machines">
+    <p class="lead">Vues d’atelier, centre CNC et bridage de pièces cylindriques.</p>
+    <p>Quatre clichés pris durant mes stages en fabrication mécanique illustrant l’environnement machines, un centre d’usinage CNC et les montages de bridage.</p>
+    <div class="pairs">
+      <figure><a href="assets/halle.jpeg" target="_blank" rel="noopener noreferrer"><img src="assets/halle.jpeg" width="675" height="900" alt="Atelier de fabrication mécanique"></a><figcaption>Atelier de fabrication mécanique.</figcaption></figure>
+      <figure><a href="assets/centre.jpeg" target="_blank" rel="noopener noreferrer"><img src="assets/centre.jpeg" width="600" height="800" alt="Centre d’usinage CNC"></a><figcaption>Centre d’usinage à commande numérique.</figcaption></figure>
+      <figure><a href="assets/bridage.jpeg" target="_blank" rel="noopener noreferrer"><img src="assets/bridage.jpeg" width="576" height="768" alt="Montage sur table machine"></a><figcaption>Bridage sur table machine.</figcaption></figure>
+      <figure><a href="assets/cylindre.jpeg" target="_blank" rel="noopener noreferrer"><img src="assets/cylindre.jpeg" width="576" height="768" alt="Serrage de pièce cylindrique"></a><figcaption>Maintien d’une pièce cylindrique en usinage.</figcaption></figure>
+    </div>
   </template>
 </body>
 </html>
-
-
