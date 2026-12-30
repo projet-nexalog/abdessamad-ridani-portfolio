@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f51606">
+  <meta name="description" content="Abdessamad Ridani, élève-ingénieur en génie industriel à Casablanca. Projets de planification, de simulation mécanique et d’IoT industriel.">
+  <title>Abdessamad Ridani — Génie industriel</title>
+  <link rel="icon" href="assets/ar.svg">
+  <link rel="preload" href="assets/rencontre.png" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 2v20M3 13l9 9 9-9"/></symbol>
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20M4 6.5c4 2 12 2 16 0M4 17.5c4-2 12-2 16 0"/></symbol>
+  </svg>
+  <a class="skip" href="#projets">Aller aux projets</a>
+  <main>
+    <section class="hero" id="accueil" aria-labelledby="name">
+      <header>
+        <a class="logo" href="#accueil" aria-label="Abdessamad Ridani, accueil">A<i>R</i></a>
+        <nav id="nav" aria-label="Navigation principale">
+          <a href="#projets">Projets</a>
+          <a href="#profil">À propos</a>
+          <a href="#parcours">Parcours</a>
+        </nav>
+        <a class="pill" href="#contact">Contact <span><svg><use href="#arrow"/></svg></span></a>
+        <button id="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span></button>
+      </header>
+      <p class="intro">Élève-ingénieur en génie industriel<br>à l’Université Mundiapolis.<br>De l’usinage à l’industrie 4.0.</p>
+      <div class="scene" aria-hidden="true">
+        <div class="hands"><div class="stone"></div><div class="steel"></div></div>
+        <div class="target"><b></b><b></b><b></b><b></b></div>
+      </div>
+      <h1 id="name"><span>Abdessamad</span> <em>Ridani</em></h1>
+      <div class="hero-base">
+        <div class="location"><svg aria-hidden="true"><use href="#globe"/></svg>Casablanca, Maroc <time id="clock"></time></div>
+        <a href="#projets">Explorer les projets <svg aria-hidden="true"><use href="#down"/></svg></a>
+      </div>
+    </section>
+
+    <section id="projets" class="section">
+      <div class="heading reveal">
+        <h2>Projets <em>choisis</em></h2>
+        <span class="label">01 — 04</span>
+      </div>
+      <div class="grid">
+        <button class="project reveal" data-id="atlas" aria-haspopup="dialog">
+          <span class="cover"></span>
+          <span class="meta">01 &nbsp; / &nbsp; Planification de production</span>
+          <span class="project-name">Atlas Optics Maroc <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+        </button>
+        <button class="project reveal" data-id="four" aria-haspopup="dialog">
+          <span class="cover"></span>
+          <span class="meta">02 &nbsp; / &nbsp; IoT industriel</span>
+          <span class="project-name">Jumeau numérique d’un four <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+        </button>
+        <button class="project reveal" data-id="euro" aria-haspopup="dialog">
+          <span class="cover"></span>
+          <span class="meta">03 &nbsp; / &nbsp; Simulation des flux</span>
+          <span class="project-name">Euro Ceramica <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+        </button>
+        <button class="project reveal" data-id="poulie" aria-haspopup="dialog">
+          <span class="cover"></span>
+          <span class="meta">04 &nbsp; / &nbsp; Calcul mécanique</span>
+          <span class="project-name">Analyse d’une poulie <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+        </button>
+      </div>
+    </section>
+
+    <section id="profil" class="section">
+      <img class="portrait reveal" src="assets/portrait.png" width="1122" height="1402" alt="Abdessamad Ridani" loading="lazy">
+      <div class="bio reveal">
+        <h2 class="label">À propos</h2>
+        <p class="quote">J’ai commencé par fabriquer des <em>pièces.</em> Aujourd’hui, j’étudie aussi <em>le chemin</em> qu’elles parcourent dans l’usine.</p>
+        <p>En atelier, j’ai appris à lire un plan, à usiner une pièce et à contrôler ses dimensions. À Mundiapolis, je travaille sur d’autres questions. Quand faut-il lancer un lot ? Où se forme la file d’attente ? Que peut-on changer pour la réduire ?</p>
+        <a class="pill" href="assets/CV-Abdessamad-Ridani.pdf" target="_blank" rel="noopener">Consulter mon CV <span><svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+      </div>
+    </section>
+
+    <section id="parcours" class="section">
+      <div class="heading reveal"><h2>Mon <em>parcours</em></h2></div>
+      <div class="resume">
+        <h3 class="label">Formation</h3>
+        <div>
+          <details open>
+            <summary><span>Université Mundiapolis</span><small>2025 — 2028</small></summary>
+            <p>Cycle ingénieur en génie industriel à Casablanca. Diplôme prévu en 2028. Je travaille notamment sur la gestion de production, la simulation des flux et l’amélioration continue.</p>
+          </details>
+          <details>
+            <summary><span>OFPPT · ISIM Mohammedia</span><small>2023 — 2025</small></summary>
+            <p>Diplôme de technicien spécialisé en méthodes en fabrication mécanique. Lecture de plans, gammes d’usinage, tournage, fraisage et métrologie.</p>
+          </details>
+        </div>
+        <h3 class="label">Expérience en atelier</h3>
+        <div>
+          <details>
+            <summary><span>Issam Fer Afrique</span><small>Juin — sept. 2025</small></summary>
+            <p>Trois mois de stage en fabrication mécanique. J’ai participé à la fabrication de pièces en réalisant des opérations d’usinage sur des machines-outils conventionnelles.</p>
+          </details>
+          <details>
+            <summary><span>Sotrafret SARL</span><small>Janv. 2025</small></summary>
+            <p>Lors de ce stage d’un mois, j’ai fabriqué un vé réglable pour positionner des pièces mécaniques, puis présenté sa réalisation en soutenance.</p>
+          </details>
+        </div>
+        <h3 class="label">Compétences</h3>
+        <div>
+          <details>
+            <summary><span>Méthodes &amp; conception</span></summary>
+            <p>Conception mécanique avec CATIA V5 et SolidWorks, analyse par éléments finis sous Abaqus, programmation ISO et préparation de gammes d’usinage.</p>
+          </details>
+          <details>
+            <summary><span>Production &amp; données</span></summary>
+            <p>Planification des besoins matières, gestion des stocks, cartographie des flux de valeur (VSM), Kanban et SMED. Analyse de données avec Excel, Power BI et Python.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="availability"><span class="label">Contact</span><p>Je recherche un stage en alternance de février à juin 2027 en méthodes, planification de production ou amélioration continue.</p></div>
+    <h2><a href="mailto:abdessamad.ridani@gmail.com">Écrivons-<em>nous</em> <svg aria-hidden="true"><use href="#arrow"/></svg></a></h2>
+    <div class="links">
+      <a href="mailto:abdessamad.ridani@gmail.com">abdessamad.ridani@gmail.com</a>
+      <a href="https://www.linkedin.com/in/abdessamad-ridani-55135a310/" target="_blank" rel="noopener">LinkedIn <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a href="assets/CV-Abdessamad-Ridani.pdf" target="_blank" rel="noopener">CV (PDF) <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a href="#accueil">Retour en haut <svg aria-hidden="true"><use href="#down"/></svg></a>
+    </div>
+  </footer>
+
+  <dialog aria-labelledby="project-title">
+    <div class="toolbar"><span class="label" id="category"></span><button class="close" aria-label="Fermer la fiche" autofocus><svg aria-hidden="true"><path d="M3 3 17 17M17 3 3 17"/></svg></button></div>
+    <article>
+      <h2 id="project-title"></h2>
+      <div id="description"></div>
+      <button class="next">Projet suivant <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+    </article>
+  </dialog>
+
+  <template id="atlas">
+    <p class="lead">Comment planifier la fabrication de 1 500 blocs optiques LED en huit semaines ?</p>
+    <p>Pour cette étude de cas fictive en équipe, nous avons décomposé le phare en sous-ensembles, puis établi un programme directeur de production de cinq lots de 300 unités.</p>
+    <p>La vis M4 apparaît deux fois dans la nomenclature. Il en faut quatre pour l’assemblage final et deux pour le module LED. Nous avons regroupé les deux besoins avant de tenir compte du stock et des délais de livraison.</p>
+    <figure><a href="assets/nomenclature.png" target="_blank" rel="noopener"><img src="assets/nomenclature.png" alt="Nomenclature à trois niveaux du bloc optique LED, agrandir dans un nouvel onglet"></a><figcaption>Extrait du projet collectif · Nomenclature du bloc optique LED</figcaption></figure>
+  </template>
+  <template id="four">
+    <p class="lead">Comment savoir si le four a réellement démarré après une commande à distance ?</p>
+    <p>J’ai coordonné l’intégration d’un prototype à cinq, de l’acquisition des mesures jusqu’à leur affichage dans une scène 3D. Les messages transitent par MQTT. Node-RED traite les données et les enregistre dans un fichier CSV.</p>
+    <p>L’interface distingue la commande envoyée de l’état confirmé par le four. Elle affiche aussi la température, l’humidité et la position de la porte. La validation sur capteurs physiques reste à compléter.</p>
+    <figure><a href="assets/four.png" target="_blank" rel="noopener"><img src="assets/four.png" alt="Écran du jumeau numérique avec retour d’état du four, agrandir dans un nouvel onglet"></a><figcaption>Capture du prototype · Projet IoT du groupe G3</figcaption></figure>
+  </template>
+  <template id="euro">
+    <p class="lead">Pour réduire l’attente à la sortie du four, faut-il changer de véhicule ou mieux organiser les départs ?</p>
+    <p>En binôme, nous avons modélisé le transfert des carreaux vers le tri. Nous avons comparé quatre scénarios sur 16 000 simulations de 72 heures, avec un chariot ou un véhicule autoguidé et différentes règles de départ.</p>
+    <p>En régime variable, le délai moyen simulé passe de 91,72 à 78,31 minutes avec un chariot et une réservation Kanban. Le véhicule autoguidé avec Kanban atteint 75,29 minutes. Nous avons proposé de tester d’abord la réservation avec le chariot existant.</p>
+    <figure><a href="assets/simulation.png" target="_blank" rel="noopener"><img src="assets/simulation.png" alt="Comparaison des volumes simulés de pièces dérivées, agrandir dans un nouvel onglet"></a><figcaption>Extrait du rapport · Les volumes dérivés augmentent quand la demande varie. Résultats simulés à vérifier sur site.</figcaption></figure>
+  </template>
+  <template id="poulie">
+    <p class="lead">Où se concentrent les contraintes dans une poulie en acier ?</p>
+    <p>Nous avons construit le modèle 3D par révolution d’une esquisse, défini les appuis et les efforts, puis maillé la pièce pour une analyse statique sous Abaqus.</p>
+    <p>Dans ce modèle, la contrainte maximale de von Mises atteint 10,15 MPa au niveau du moyeu. Pour vérifier que cette valeur dépend peu de la taille des éléments, il faudrait affiner le maillage et comparer les résultats.</p>
+    <figure><a href="assets/contraintes.png" target="_blank" rel="noopener"><img src="assets/contraintes.png" alt="Carte des contraintes de von Mises dans le moyeu, agrandir dans un nouvel onglet"></a><figcaption>Capture Abaqus · Étude par éléments finis réalisée en binôme</figcaption></figure>
+  </template>
+</body>
+</html>
+
+
